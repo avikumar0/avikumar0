@@ -37,4 +37,4 @@ Most of that work is in private repos. The projects below are public.
 </picture>
 
 ### Find me
-[LinkedIn](https://www.linkedin.com/in/avinash-kumar-969866130/) · [LeetCode](https://leetcode.com/avi_kr_001/) · Kolkata, India
+[Portfolio](https://avinashkumar.tech) · [LinkedIn](https://www.linkedin.com/in/avinash-kumar-969866130/) · [LeetCode](https://leetcode.com/avi_kr_001/) · Kolkata, India
