@@ -1,6 +1,6 @@
 # Hi, I'm Avinash 👋
 
-I'm a full-stack developer at **Wiyse**, working across a Next.js + TypeScript frontend and FastAPI services on PostgreSQL and Redis. I care about fast pages, reliable backends and code that comes with tests.
+I'm a full-stack developer working across a Next.js + TypeScript frontend and FastAPI services on PostgreSQL and Redis. I care about fast pages, reliable backends and code that comes with tests.
 
 ### What I've been doing lately
 - Cut about **2.5 MB** from a heavy page by moving work out of the browser and lazy-loading media libraries
