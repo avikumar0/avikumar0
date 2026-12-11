@@ -27,11 +27,6 @@ Most of that work is in private repos. The projects below are public.
 
 ### Activity
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avikumar0/avikumar0/output/activity-graph-dark.svg">
-  <img alt="Contribution activity over the last 60 days" src="https://raw.githubusercontent.com/avikumar0/avikumar0/output/activity-graph-light.svg">
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=avikumar0&theme=github-dark-blue&hide_border=true">
   <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=avikumar0&hide_border=true">
 </picture>
